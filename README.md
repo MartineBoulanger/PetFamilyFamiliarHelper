@@ -23,15 +23,16 @@ Select **Back** to return to the same place in the list.
 
 ## Commands and controls
 
-| Action                         | Result                                                             |
-| ------------------------------ | ------------------------------------------------------------------ |
-| `/pffh`                        | Open or close the tracker                                          |
-| `/pffh options`                | Open the addon settings                                            |
-| `/ffh`                         | Same as `/pffh` when the addon FamilyFamiliarHelper is not enabled |
-| Drag the title bar             | Move the window                                                    |
-| Left-click the minimap button  | Open or close the tracker                                          |
-| Right-click the minimap button | Open settings                                                      |
-| Drag the minimap button        | Move it around the minimap                                         |
+| Action                                 | Result                                                             |
+| -------------------------------------- | ------------------------------------------------------------------ |
+| `/pffh`                                | Open or close the tracker                                          |
+| `/pffh options`                        | Open the addon settings                                            |
+| `/ffh`                                 | Same as `/pffh` when the addon FamilyFamiliarHelper is not enabled |
+| Drag the title bar                     | Move the window                                                    |
+| Left-click the minimap button          | Open or close the tracker                                          |
+| Right-click the minimap button         | Open settings                                                      |
+| Shift + right-click the minimap button | Reset the tracker window to the center of the screen               |
+| Drag the minimap button                | Move it around the minimap                                         |
 
 The minimap button is optional and hidden by default. Enable it with `/pffh options`.
 
