@@ -1,6 +1,6 @@
 ## Interface: 120105,120107,120200
 ## Title: Pet Family Familiar Helper
-## Version: 1.0.0
+## Version: 1.0.1
 ## Notes: Displays progress on the Family Familiar battle pet achievements.
 ## Notes-deDE: Zeigt den Fortschritt bei den „Familienbande“-Erfolgen für Haustierkämpfe an.
 ## Notes-esES: Muestra el progreso de los logros de «Familia de mascotas» (Family Familiar).

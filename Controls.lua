@@ -28,7 +28,7 @@ local icon = map:CreateTexture(nil, "BACKGROUND")
 
 icon:SetSize(23, 23)
 icon:SetPoint("CENTER")
-icon:SetTexture([[Interface\Icons\Icon_PetFamily_Beast]])
+icon:SetTexture([[Interface\Icons\icon_hippogold]])
 
 local mask = map:CreateMaskTexture()
 
